@@ -513,3 +513,71 @@ footer {
         font-size: 1.8rem;
     }
 }
+/* Live Hero Background */
+.hero-live {
+    position: relative;
+    overflow: hidden;
+    background-color: #2a1a0f; /* Dark wood base */
+    color: #fff;
+    padding: 100px 20px;
+    border-bottom: 4px solid #b55522;
+}
+
+/* The animated grain/shadow effect */
+.hero-live::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    /* Subtle dark wood colors mixed with a deep brown */
+    background: linear-gradient(
+        45deg, 
+        rgba(42, 26, 15, 0.9) 0%, 
+        rgba(74, 46, 21, 0.8) 25%, 
+        rgba(30, 18, 10, 0.9) 50%, 
+        rgba(74, 46, 21, 0.8) 75%, 
+        rgba(42, 26, 15, 0.9) 100%
+    );
+    background-size: 50% 50%;
+    animation: woodGrainMove 20s linear infinite;
+    z-index: 0;
+}
+
+@keyframes woodGrainMove {
+    0% { transform: translate(0, 0); }
+    50% { transform: translate(-5%, -5%); }
+    100% { transform: translate(0, 0); }
+}
+
+/* Ensure content stays above the background */
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-live h1 {
+    color: #ffffff;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+.hero-live p {
+    color: #e0e0e0;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+/* Adjust secondary button for dark background */
+.hero-live .btn-secondary {
+    color: #fff;
+    border-color: #fff;
+}
+
+.hero-live .btn-secondary:hover {
+    background-color: #fff;
+    color: #4a2e15;
+}
