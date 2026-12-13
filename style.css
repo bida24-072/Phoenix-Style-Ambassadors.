@@ -229,3 +229,124 @@ footer {
         font-size: 2rem;
     }
 }
+/* Home page content blocks */
+.home-section {
+    margin-bottom: 60px;
+}
+
+.section-intro {
+    color: #555;
+    margin-bottom: 25px;
+    max-width: 700px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #4a2e15;
+    border: 1px solid #4a2e15;
+}
+
+.btn-secondary:hover {
+    background-color: #4a2e15;
+    color: #fff;
+}
+
+/* Service cards */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.service-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-left: 3px solid #b55522;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+.service-card h3 {
+    font-size: 1.1rem;
+    color: #4a2e15;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-size: 0.92rem;
+    color: #555;
+}
+
+/* Steps */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.step {
+    background: #f0ece6;
+    padding: 24px;
+    border-radius: 4px;
+}
+
+.step-number {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    text-align: center;
+    background: #b55522;
+    color: #fff;
+    border-radius: 50%;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.step h3 {
+    font-size: 1.05rem;
+    color: #4a2e15;
+    margin-bottom: 8px;
+}
+
+.step p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Closing CTA */
+.closing-cta {
+    background: #4a2e15;
+    color: #fff;
+    padding: 40px 30px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.closing-cta h2 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+}
+
+.closing-cta p {
+    color: #e0d8cc;
+    margin-bottom: 20px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.closing-cta a {
+    color: #f0b88a;
+}
+
+.closing-cta a:hover {
+    text-decoration: underline;
+}
