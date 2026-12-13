@@ -350,3 +350,166 @@ footer {
 .closing-cta a:hover {
     text-decoration: underline;
 }
+/* Portfolio hero */
+.portfolio-hero {
+    background: #f0ece6;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 50px 20px;
+}
+
+.portfolio-hero h1 {
+    font-size: 2.2rem;
+    color: #4a2e15;
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.portfolio-hero p {
+    color: #555;
+    max-width: 640px;
+    margin-bottom: 30px;
+}
+
+.portfolio-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px;
+    max-width: 700px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 1.5rem;
+    color: #b55522;
+}
+
+.stat span {
+    font-size: 0.85rem;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Filter bar */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 30px;
+    padding-top: 10px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 20px;
+}
+
+.filter-btn {
+    background: #fff;
+    border: 1px solid #d0c8bc;
+    color: #4a2e15;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.filter-btn:hover {
+    border-color: #b55522;
+}
+
+.filter-btn.active {
+    background: #b55522;
+    border-color: #b55522;
+    color: #fff;
+}
+
+/* Gallery cards — richer body */
+.gallery-item {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.gallery-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #b55522;
+    font-weight: bold;
+}
+
+.gallery-body h2 {
+    font-size: 1.15rem;
+    color: #4a2e15;
+    font-weight: bold;
+    margin: 0;
+}
+
+.materials {
+    font-size: 0.8rem;
+    color: #888;
+    font-style: italic;
+}
+
+.gallery-body p {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+.gallery-link {
+    margin-top: auto;
+    font-size: 0.9rem;
+    color: #b55522;
+    font-weight: bold;
+    padding-top: 8px;
+    border-top: 1px solid #eee;
+}
+
+.gallery-link:hover {
+    color: #8c4018;
+}
+
+.gallery-item.hidden {
+    display: none;
+}
+
+/* Quote strip */
+.quote-strip {
+    background: #4a2e15;
+    color: #fff;
+    padding: 40px 30px;
+    border-radius: 4px;
+    margin: 50px 0;
+    text-align: center;
+}
+
+.quote-strip blockquote {
+    font-size: 1.3rem;
+    font-style: italic;
+    max-width: 640px;
+    margin: 0 auto 10px auto;
+    line-height: 1.5;
+}
+
+.quote-credit {
+    font-size: 0.85rem;
+    color: #c9b8a3;
+}
+
+@media (max-width: 768px) {
+    .portfolio-hero h1 {
+        font-size: 1.8rem;
+    }
+}
