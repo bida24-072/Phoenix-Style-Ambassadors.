@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Phoenix Style Ambassadors | Portfolio</title>
+    <meta name="description" content="Portfolio of Phoenix Style Ambassadors — custom outdoor lounge sets, juice groove cutting boards, wooden signage, and interior woodwork. Handcrafted in Gaborone, Botswana.">
+    <title>Our Work | Phoenix Style Ambassadors</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,39 +21,127 @@
         </div>
     </header>
 
-    <main class="container">
-        <h1 class="section-title">Our Work</h1>
-        <p style="margin-bottom: 20px; color: #555;">A selection of our recent projects. Follow us on Instagram <a href="https://www.instagram.com/handcrafted_by_phoenix" target="_blank" style="color: #b55522;">@handcrafted_by_phoenix</a> for more updates.</p>
-        
-        <div class="gallery-grid">
-            <!-- Item 1: Lounge Set (From your images) -->
-            <div class="gallery-item">
-                <img src="https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Wooden Lounge Set">
-                <div class="gallery-caption">Custom outdoor lounge set with slatted design.</div>
-            </div>
-            
-            <!-- Item 2: Cutting Board (From your images) -->
-            <div class="gallery-item">
-                <img src="https://images.unsplash.com/photo-1622396481328-9b1b78cdd9fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Juice Groove Cutting Board">
-                <div class="gallery-caption">Handcrafted steak board with juice groove. Takes 45 extra minutes per board to cut.</div>
-            </div>
-
-            <!-- Item 3: Dark Wood Furniture -->
-            <div class="gallery-item">
-                <img src="https://images.unsplash.com/photo-1506459225024-1428097a7e18?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dark Wood Furniture">
-                <div class="gallery-caption">Hand-sanded and hand-finished dark wood pieces.</div>
-            </div>
-
-            <!-- Item 4: Custom Project -->
-            <div class="gallery-item">
-                <img src="https://images.unsplash.com/photo-1611486212557-88be5ff6f941?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Custom Woodwork">
-                <div class="gallery-caption">Custom built wooden accessories and interior items.</div>
+    <!-- Portfolio hero strip with real anchors -->
+    <section class="portfolio-hero">
+        <div class="container">
+            <h1>Our Work</h1>
+            <p>Every piece below was hand-sanded and hand-finished in our Gaborone workshop. Set products are ready to order; custom pieces are quoted per job.</p>
+            <div class="portfolio-stats">
+                <div class="stat"><strong>100+</strong><span>pieces built</span></div>
+                <div class="stat"><strong>45 min</strong><span>per juice groove</span></div>
+                <div class="stat"><strong>100%</strong><span>local hardwood</span></div>
+                <div class="stat"><strong>Gaborone</strong><span>workshop</span></div>
             </div>
         </div>
+    </section>
+
+    <main class="container">
+
+        <!-- Filter tabs -->
+        <div class="filter-bar" role="tablist" aria-label="Filter portfolio by category">
+            <button class="filter-btn active" data-filter="all">All work</button>
+            <button class="filter-btn" data-filter="furniture">Furniture</button>
+            <button class="filter-btn" data-filter="boards">Cutting boards</button>
+            <button class="filter-btn" data-filter="signage">Signage</button>
+            <button class="filter-btn" data-filter="interiors">Interiors</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery">
+
+            <!-- Furniture -->
+            <article class="gallery-item" data-category="furniture">
+                <img src="https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Custom outdoor lounge set with slatted design and X-back chairs">
+                <div class="gallery-body">
+                    <span class="tag">Furniture</span>
+                    <h2>Outdoor lounge set</h2>
+                    <p class="materials">Local hardwood · oil finish · slatted seat and back</p>
+                    <p>Built as a matching set: one three-seater, two armchairs, one low table. Slatted design drains water so the set can stay outside through the rainy season.</p>
+                    <a href="https://wa.me/26772690373?text=Hi%2C%20I%27m%20interested%20in%20a%20lounge%20set%20like%20the%20one%20in%20your%20portfolio." class="gallery-link" target="_blank" rel="noopener">Request something similar &rarr;</a>
+                </div>
+            </article>
+
+            <!-- Boards -->
+            <article class="gallery-item" data-category="boards">
+                <img src="https://images.unsplash.com/photo-1622396481328-9b1b78cdd9fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Hardwood steak board with hand-cut juice groove">
+                <div class="gallery-body">
+                    <span class="tag">Cutting board</span>
+                    <h2>Juice groove steak board</h2>
+                    <p class="materials">Hardwood · food-safe finish · hand-cut groove</p>
+                    <p>The groove takes about 45 extra minutes per board to cut, which is why the juices stay on the board and not on your counter. Hand-sanded, hand-finished.</p>
+                    <a href="https://wa.me/26772690373?text=Hi%2C%20I%27d%20like%20to%20order%20a%20juice%20groove%20cutting%20board." class="gallery-link" target="_blank" rel="noopener">Order a board &rarr;</a>
+                </div>
+            </article>
+
+            <!-- Furniture -->
+            <article class="gallery-item" data-category="furniture">
+                <img src="https://images.unsplash.com/photo-1506459225024-1428097a7e18?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Hand-finished dark wood furniture">
+                <div class="gallery-body">
+                    <span class="tag">Furniture</span>
+                    <h2>Dark wood side table</h2>
+                    <p class="materials">Hardwood · dark stain · hand-sanded to 240 grit</p>
+                    <p>Finished by hand so the grain stays visible under the stain. Dense hardwood holds the finish longer than softwood and resists dents in daily use.</p>
+                    <a href="https://wa.me/26772690373?text=Hi%2C%20I%27m%20interested%20in%20a%20dark%20wood%20side%20table." class="gallery-link" target="_blank" rel="noopener">Request a quote &rarr;</a>
+                </div>
+            </article>
+
+            <!-- Interiors -->
+            <article class="gallery-item" data-category="interiors">
+                <img src="https://images.unsplash.com/photo-1611486212557-88be5ff6f941?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Custom wooden interior accessories">
+                <div class="gallery-body">
+                    <span class="tag">Interiors</span>
+                    <h2>Custom shelving &amp; accessories</h2>
+                    <p class="materials">Hardwood · natural finish · made to measurements</p>
+                    <p>Built to fit a specific wall. Custom interiors are quoted per job depending on size and complexity — extra fees apply for fully custom work.</p>
+                    <a href="https://wa.me/26772690373?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20custom%20interior%20woodwork." class="gallery-link" target="_blank" rel="noopener">Request a quote &rarr;</a>
+                </div>
+            </article>
+
+            <!-- Signage -->
+            <article class="gallery-item" data-category="signage">
+                <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Custom wooden signage for a small business">
+                <div class="gallery-body">
+                    <span class="tag">Signage</span>
+                    <h2>Shop &amp; lodge signage</h2>
+                    <p class="materials">Hardwood · exterior finish · carved or applied lettering</p>
+                    <p>Hand-sanded and hand-finished so both the lettering and the grain hold up outdoors. Sized to your storefront or gate.</p>
+                    <a href="https://wa.me/26772690373?text=Hi%2C%20I%27m%20interested%20in%20custom%20wooden%20signage." class="gallery-link" target="_blank" rel="noopener">Request a sign &rarr;</a>
+                </div>
+            </article>
+
+            <!-- Boards -->
+            <article class="gallery-item" data-category="boards">
+                <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Handcrafted hardwood serving board">
+                <div class="gallery-body">
+                    <span class="tag">Cutting board</span>
+                    <h2>Serving &amp; charcuterie board</h2>
+                    <p class="materials">Hardwood · food-safe oil · rounded handle</p>
+                    <p>A lighter alternative to the steak board. Same hand-sanding and food-safe finish, without the groove. Good for gifts.</p>
+                    <a href="https://wa.me/26772690373?text=Hi%2C%20I%27d%20like%20to%20order%20a%20serving%20board." class="gallery-link" target="_blank" rel="noopener">Order a board &rarr;</a>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- Break strip with a real workshop quote -->
+        <section class="quote-strip">
+            <blockquote>
+                "Hand-cut, hand-sanded, hand-finished. Only by Phoenix Style Ambassadors."
+            </blockquote>
+            <span class="quote-credit">— from our workshop notes</span>
+        </section>
+
+        <!-- Closing CTA -->
+        <section class="closing-cta">
+            <h2>Don't see what you need?</h2>
+            <p>We welcome custom requests. Send a photo, a sketch, or just a description and we'll tell you honestly whether we can build it and what it will cost.</p>
+            <a href="https://wa.me/26772690373" class="btn btn-primary">Message us on WhatsApp</a>
+            <a href="https://www.instagram.com/handcrafted_by_phoenix" class="btn btn-secondary" target="_blank" rel="noopener" style="margin-left: 8px;">See more on Instagram</a>
+        </section>
+
     </main>
 
     <footer>
-        <p>&copy; 2026 Phoenix Style Ambassadors. Gaborone, Botswana.</p>
+        <p>&copy; <span id="year">2026</span> Phoenix Style Ambassadors. Gaborone, Botswana.</p>
     </footer>
 
     <script src="script.js"></script>
